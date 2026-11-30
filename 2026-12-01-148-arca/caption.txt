@@ -4,7 +4,7 @@ El viejo 0800 ya no va: ahora el teléfono de Orientación al Consumidor es la L
 Tiene que figurar en facturas y tickets, legible y destacado.
 El texto que pide la ley: "Orientación al Consumidor Provincia de Buenos Aires 148".
 
-En Comprobantes en línea de ARCA se carga una sola vez, en "Datos Adicionales del Comprobante" → "Leyenda" → Guardar.
+En Comprobantes en línea de ARCA se carga en "Datos Adicionales del Comprobante" → "Leyenda" → Guardar.
 Si usás otro sistema o controlador fiscal, el cambio se hace ahí.
 
 Comentá 148 y te ayudo a ver si te corresponde.
