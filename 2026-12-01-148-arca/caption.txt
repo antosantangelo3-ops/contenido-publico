@@ -1,0 +1,16 @@
+Si facturás a consumidor final en Provincia de Buenos Aires, desde el 21/11 tu factura tiene que decir 148.
+
+El viejo 0800 ya no va: ahora el teléfono de Orientación al Consumidor es la Línea 148.
+Tiene que figurar en facturas y tickets, legible y destacado.
+El texto que pide la ley: "Orientación al Consumidor Provincia de Buenos Aires 148".
+
+En Comprobantes en línea de ARCA se carga una sola vez, en "Datos Adicionales del Comprobante" → "Leyenda" → Guardar.
+Si usás otro sistema o controlador fiscal, el cambio se hace ahí.
+
+Comentá 148 y te ayudo a ver si te corresponde.
+Mandáselo a quien tiene un local en Provincia.
+
+Antonella Santangelo · Contadora Pública (UBA) · T° 421 F° 119 · CPCECABA
+Fuente: Ley 13.987 (arts. 1 y 2) · Res. 386/2026 del Ministerio de Producción, Ciencia e Innovación Tecnológica PBA (BO 22/10/2026) · Ley 13.133
+
+#facturacion #monotributo #arca #provinciadebuenosaires
